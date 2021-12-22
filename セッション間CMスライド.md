@@ -36,7 +36,7 @@ https://2020.scalamatsuri.org/ja/cm
 **2022/2/18(金)**
 
 ## ご提出フォーム
-https://forms.gle/qZKkPQZ2VxZXAAa39
+https://forms.gle/MoZ8HRHNWK6n7Kub8
 
 ### フォームが開けない場合  
 貴社のGoogleアカウントの設定によっては、フォームが開けない場合がございます。  
