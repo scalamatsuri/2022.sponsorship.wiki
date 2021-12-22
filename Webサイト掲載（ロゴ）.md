@@ -19,7 +19,7 @@
 **ご準備ができ次第**
 
 ## ご提出フォーム
-https://forms.gle/rRkf3f54UFibUaA39
+https://forms.gle/APs1qpibMiZRdW3L9
 ### フォームが開けない場合  
 貴社のGoogleアカウントの設定によっては、フォームが開けない場合がございます。  
 その場合は大変お手数ですが下記のものをsponsor[at]scalamatsuri.orgへメールでお送りください。  
