@@ -42,7 +42,7 @@ ScalaMatsuri Webサイトに掲載する以下の情報について、ご提出�
 **ご準備ができ次第**
 
 ## ご提出フォーム
-https://forms.gle/fbSMV4MPZqd4Tm2a8
+https://forms.gle/QuzwV9Qy6f38DNBo7
 
 ## 関連するFAQ
 - [[各特典共通|FAQ#各特典共通]]
