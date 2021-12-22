@@ -9,7 +9,7 @@
 
 スライド埋め込みは、SlideShareおよびSpeakerDeckについて表示の確認をしております。
 
-参考：<a href="https://scalamatsuri.org/ja/sponsors/">今年の掲載予定サンプル</a>
+参考：今年の掲載予定サンプル</a>
 
 <img src="https://i.gyazo.com/fbd8307926b458708b0ffee18a3e1b3c.png" width="600"/>
 
