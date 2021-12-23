@@ -1,6 +1,6 @@
 # スポンサー特典のご案内
 
-こちらは[ScalaMatsuri 2020](https://scalamatsuri.org/ja/) のスポンサー特典に関するwikiです。
+こちらは[ScalaMatsuri 2022](https://scalamatsuri.org/ja/) のスポンサー特典に関するwikiです。
 最新の情報が掲載されていますので、何かご不明点がある場合はまず、こちらのwikiをご参照ください。
 
 ## ご提出物〆切一覧
@@ -9,7 +9,7 @@
 |--|--|--|--|
 |全スポンサー|ご準備ができ次第|Webサイト掲載用ロゴ| https://forms.gle/APs1qpibMiZRdW3L9 |
 |将軍・大名|ご準備ができ次第|Webサイト掲載用広告ページ| https://forms.gle/QuzwV9Qy6f38DNBo7 |
-|将軍・大名|2021/2/18(金)|セッション間上映スライド素材| https://forms.gle/MoZ8HRHNWK6n7Kub8 |
+|将軍・大名|2022/2/18(金)|セッション間上映スライド素材| https://forms.gle/MoZ8HRHNWK6n7Kub8 |
 
 ## 各特典について
 
