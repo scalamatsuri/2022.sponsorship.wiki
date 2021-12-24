@@ -5,7 +5,7 @@
 ## 概要
 [ScalaMatsuriウェブサイト](https://scalamatsuri.org/ja/)のトップページにロゴを掲載いたします。将軍スポンサーはfirst view位置（下記画像参照）、その他のスポンサープランではトップページ下部に掲載いたします。 
 
-参考：2020年度 将軍スポンサーロゴ掲載例
+参考：[2020年度 将軍スポンサーロゴ掲載例](https://2020.scalamatsuri.org/ja/)
 [![Image from Gyazo](https://i.gyazo.com/8db1b705e12270ff783ab5a7a460b3df.jpg)](https://gyazo.com/8db1b705e12270ff783ab5a7a460b3df)
 
 ## ご提出物
@@ -29,7 +29,7 @@ https://forms.gle/APs1qpibMiZRdW3L9
 https://scalamatsuri.org/ に掲載するロゴをお送りください。下記の条件を満たして頂きますようお願いいたします。  
 【①アスペクト比20*7の画像 ②背景色は白 ③png / jpg / svg いずれかの形式のファイル】  
 サイト掲載時に原寸のまま表示できない場合がございますが、ご了承いただけますようお願いいたします。  
-(参考：前年のロゴ掲載例 https://2020.scalamatsuri.org/ja/sponsors)
+(参考：前年のロゴ掲載例 https://2020.scalamatsuri.org/ja/)
 
 - ロゴ画像のリンク先URL  
 掲載するロゴにリンクを張ることができます。貴社サイトなどご希望するURLをご記入ください。  
