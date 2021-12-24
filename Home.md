@@ -9,8 +9,9 @@
 |--|--|--|--|
 |全スポンサー|ご準備ができ次第|Webサイト掲載用ロゴ| https://forms.gle/APs1qpibMiZRdW3L9 |
 |将軍・大名|ご準備ができ次第|Webサイト掲載用広告ページ| https://forms.gle/QuzwV9Qy6f38DNBo7 |
-|将軍・大名|2022/2/18(金)|セッション間上映スライド素材| https://forms.gle/MoZ8HRHNWK6n7Kub8 |
-|別売り|2022/3/4(金)|バーチャルブーススライド| メールにてsponsor[at]scalamatsuri.orgまで |
+|将軍・大名|2022/2/18(金)|セッション間CMスライド素材| https://forms.gle/MoZ8HRHNWK6n7Kub8 |
+|バーチャルブース（別売り）を購入された方|2022/3/4(金)|タイムテーブル掲載コンテンツの情報| 後日ご案内予定 |
+|バーチャルブース（別売り）を購入された方|2022/3/4(金)|スライド| メールにてsponsor[at]scalamatsuri.orgまで |
 
 ## 各特典について
 
